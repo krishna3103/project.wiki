@@ -11,6 +11,7 @@
 * Follow the SOLID principles
 * Follow the PSR
 * Git repo
+* Project documentation
 
 # Command documentation
 **File Path:**
