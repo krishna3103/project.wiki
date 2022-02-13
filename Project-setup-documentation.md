@@ -1,4 +1,4 @@
-1. Extract the attached docker config files inside any folder
+1. Extract the attached docker config files inside any folder OR 
 you can clone this repo as well: git clone https://github.com/krishna3103/linuxconfig.git
 
 2. Enter in this directory(linuxconfig) from the console
