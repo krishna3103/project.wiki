@@ -7,7 +7,7 @@
 * Use symphony command to execute: import XML data to google sheet
 * Wrote Tests cases
 * Error handling
-* Log the error in file based on env(var/log/dev.log OR var/log/prod.log)
+* Log the error in file based on env(var/log/dev.log **OR** var/log/prod.log)
 * Follow the SOLID principles
 * Follow the PSR
 * Git repo
