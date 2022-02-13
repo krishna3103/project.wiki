@@ -2,14 +2,15 @@
 * Import XML data file from local or online, to google spreadsheet via google spreadsheet APIs.
 
 # Key outcome
-* Easy to set up the project via docker.
+* Easy to set up the project via docker
 * Install the dependencies like PHPUnit and google/apiclient via composer
-* Use symphony command to execute: import XML data to google sheet.
-* Wrote Tests cases.
+* Use symphony command to execute: import XML data to google sheet
+* Wrote Tests cases
 * Error handling
 * Log the error in file based on env(var/log/dev.log OR var/log/prod.log)
-* Follow the SOLID principles.
-* Follow the PSR.
+* Follow the SOLID principles
+* Follow the PSR
+* Git repo
 
 # Command documentation
 **File Path:**
